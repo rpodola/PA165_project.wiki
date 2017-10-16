@@ -1,8 +1,8 @@
 Welcome to the PA165_project wiki!
 
-Goal of this project is develop a system for recording of sports activities and calculation of calories burned. It is a team project of the PA165 subject consisting of 4 members. A more detailed description can be found in the [Project description](https://github.com/rpodola/PA165_project/wiki/Home/_edit#project-description) paragraph. 
+Goal of this project is develop a system for recording of sports activities and calculation of calories burned. It is a team project of the PA165 subject consisting of 4 members. A more detailed description can be found in the [Project description](https://github.com/rpodola/PA165_project/wiki#project-description) paragraph. 
 
-Releasing of the project will consists of 3 milestones. First milestone will be released on 30.10., second on 27.11 and the last one on 18.12. Releasing of every milestone should follow certain [requirements](https://github.com/rpodola/PA165_project/wiki/Home/_edit#requirements). 
+Releasing of the project will consists of 3 milestones. First milestone will be released on 30.10., second on 27.11 and the last one on 18.12. Releasing of every milestone should follow certain [requirements](https://github.com/rpodola/PA165_project/wiki#requirements). 
 
 # Project description
 
