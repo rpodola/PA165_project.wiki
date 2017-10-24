@@ -6,6 +6,7 @@ Releasing of the project will consists of 3 milestones. First milestone will be 
 
 # Project description
 The system keeps data about users and sport activities which certain user does. Each of the sport activity consumes different amount of energy (burns different amount of calories) which is also close related to certain user's properties e.g. weight, age, even gender. User can record the activity he did with all necessary data (like time, duration, distance, etc.) and the system will then calculate burned calories of that activity for him. User can later view all records and obtain a view of his progress in certain activity or a general overview of his burned calories.
+
 Amounts of burned calories for certain properties were taken from this [table](http://www.nutristrategy.com/activitylist.htm)
 
 # Requirements 
