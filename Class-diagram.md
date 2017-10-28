@@ -1,1 +1,1 @@
-![](https://github.com/rpodola/PA165_project/blob/test-record/doc/class.jpg)
+![](https://github.com/rpodola/PA165_project/blob/master/doc/class.png)
